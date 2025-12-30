@@ -1,5 +1,8 @@
 # Cursor Rules Repository
 
+> ⚠️ **CURSOR IDE TOOLS CONSOLIDATION**: This repository is the canonical hub for Cursor IDE tooling. Related tools (cursor-audio-notifications, mcp-cypress-tool) are being evaluated for consolidation into this monorepo under organized directories: /rules, /plugins, /examples, /tools. This maintains the hierarchical structure while centralizing maintenance. See [Consolidation Strategy](#) for details.
+> 
+
 A comprehensive collection of Cursor IDE rules for developing AI-powered applications with a focus on agentic workflows, TypeScript development, and cognitive architectures.
 
 ## Structure
